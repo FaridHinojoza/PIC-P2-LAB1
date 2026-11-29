@@ -1,16 +1,22 @@
-# React + Vite
+# Encuesta de la clase · Laboratorio 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interfaz de la encuesta de la clase construida con React y Vite usando componentes funcionales, `props`, `children` y atributos de accesibilidad (`label` + `htmlFor`, `fieldset` + `legend`, `aria-labelledby`, `aria-describedby`).
 
-Currently, two official plugins are available:
+## Cómo ejecutar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Instalar las dependencias:
 
-## React Compiler
+```bash
+npm install
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. Iniciar el servidor de desarrollo:
 
-## Expanding the ESLint configuration
+```bash
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Declaración de uso de IA
+
+- **Qué se pidió:** Estructurar una versión inicial de los distintos componentes para el proyecto en base al enunciado de la actividad. Adicionalmente se solicitó la creación de unos estilos para `src/index.css` a fin de volver más agradable la presentación del proyecto.
+- **Qué se cambió o verificó:** Los 8 componentes creados dentro de `src/components/` fueron revisados minuciosamente para garantizar que cumpliesen de forma lógica con lo estipulado en las directrices del laboratorio, así como verificar que unicamente se estuviese haciendo uso de características y funcionalidades aprendidas durante clases para su desarrollo.
