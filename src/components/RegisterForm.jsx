@@ -1,3 +1,4 @@
+// Formulario estático de registro con etiquetas asociadas y texto de ayuda accesible
 const RegisterForm = () => (
   <form>
     <div>

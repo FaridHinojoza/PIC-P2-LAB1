@@ -1,3 +1,4 @@
+// Formulario estático de administración (su funcionalidad se implementa en capítulos posteriores)
 const AdminQuestionForm = () => (
   <form>
     <div>
